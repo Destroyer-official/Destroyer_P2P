@@ -19,11 +19,11 @@
 
 ## Overview
 
-Secure P2P Chat is a maximum encrypted communication system designed for high-security environments. It combines classical cryptography with post-quantum algorithms to provide protection against both conventional and quantum computing threats.
+Secure P2P Chat is a encrypted peer-to-peer communication system designed for high-security environments. It combines classical cryptography with post-quantum algorithms to provide protection against both conventional and quantum computing threats.
 
 ### 🚀 NEW: Enhanced Post-Quantum Cryptography
 
-This project now integrates enhanced post-quantum cryptographic implementations from `pqc_algorithms.py`, providing state-of-the-art, military-grade, future-proof security with improved side-channel resistance, constant-time operations, and protection against emerging threats.
+This project now integrates enhanced post-quantum cryptographic implementations from `pqc_algorithms.py`, providing hybrid classical and post-quantum cryptographic primitives with improved side-channel resistance, constant-time operations, and protection against emerging threats.
 
 ### Core Security Features
 
@@ -69,14 +69,14 @@ The latest update introduces direct integration of post-quantum cryptography thr
 The project now fully integrates enhanced post-quantum cryptographic implementations from `pqc_algorithms.py`:
 
 - **Enhanced ML-KEM-1024**: Improved key encapsulation with better side-channel resistance and security
-- **Enhanced FALCON-1024**: Upgraded signature algorithm with military-grade security enhancements
+- **Enhanced FALCON-1024**: Upgraded signature algorithm with updated parameter configurations
 - **Enhanced HQC**: Additional algorithm for cryptographic diversity
 - **Constant-Time Operations**: Improved protection against timing side-channel attacks
 - **Side-Channel Protection**: Enhanced security against all forms of side-channel attacks
 - **Secure Memory Management**: Improved secure memory wiping and protection
 - **Security Testing**: Enhanced security testing and validation capabilities
 
-These implementations have been integrated throughout the entire codebase, replacing standard implementations with enhanced versions for truly state-of-the-art, military-grade, future-proof security.
+These implementations have been integrated throughout the entire codebase, replacing standard implementations with enhanced versions for truly hybrid classical and post-quantum cryptographic primitives.
 
 #### EnhancedFALCON_1024 Implementation (June 2025)
 
@@ -230,7 +230,7 @@ To defeat memory-scraping attacks and ensure that sensitive cryptographic materi
 | **Memory Position Randomization** | Implements an ASLR-like mechanism (`MemoryPositionRandomizer`) that allocates memory for critical keys at randomized, page-aligned addresses.                                    | Thwarts memory-scanning attacks by making it computationally infeasible for an attacker to predict key locations.    |
 | **Process Isolation**        | Runs the most sensitive cryptographic operations (key generation, signing) in a sandboxed child process (`SecureProcessIsolation`) with a restricted interface to the main application. | Creates a strong security boundary; even if the main application is compromised, the crypto process remains isolated. |
 
-### Quantum Resistance Future-Proofing
+### Quantum Resistance post-quantum-readying
 
 To ensure long-term security against the threat of future quantum computers, the application employs a multi-faceted, forward-thinking strategy for quantum resistance.
 
@@ -615,7 +615,7 @@ graph TB
         TLS["tls_channel_manager.py<br>QUANTUM WORMHOLE GENERATOR<br>Ciphers: XChaCha20-Poly1305 • AES-512-GCM<br>Space-Time Integrity: 99.99997%"]
         CA["ca_services.py<br>IDENTITY VERIFICATION LATTICE<br>X.509++ Neural Certificates • ChaCha20-Poly1305<br>Zero-Knowledge Trust Protocol"]
         KEX["hybrid_kex.py<br>ENTANGLEMENT FORGE PRIME<br>X3DH • ML-KEM-1024 (NIST PQC-R5)<br>Reality-Anchored Key Materialization"]
-        DR["double_ratchet.py<br>TEMPORAL ENCRYPTION CONSCIOUSNESS<br>Quantum Ratchet • FALCON-1024 Authentication<br>Future-Proof Encryption Rating: 99.8%"]
+        DR["double_ratchet.py<br>TEMPORAL ENCRYPTION CONSCIOUSNESS<br>Quantum Ratchet • FALCON-1024 Authentication<br>post-quantum-ready Encryption Rating: 99.8%"]
     end
 
     subgraph SecurityLayer["🔐 MOLECULAR SECURITY SUBSTRATE"]
@@ -1154,13 +1154,13 @@ These integral components are part of the project's internal architecture:
 
 ## 🎯 Potential Use Cases: Securing Tomorrow's Sensitive Communications
 
-This platform is designed for scenarios demanding the highest levels of communication security and future-proof confidentiality:
+This platform is designed for scenarios demanding the highest levels of communication security and post-quantum-ready confidentiality:
 
 - **National Security & Defense**: Ultra-secure, quantum-resistant channels for governmental and military intelligence.
 - **Critical Financial Infrastructure**: Protecting high-value transactions and sensitive financial data against next-generation threats.
 - **Investigative Journalism & Whistleblowing**: Providing untraceable and unbreakable communication lines for individuals in high-risk environments.
 - **Corporate Espionage Countermeasures**: Safeguarding intellectual property, trade secrets, and strategic discussions from advanced persistent threats.
-- **Telemedicine & Healthcare Data**: Ensuring HIPAA compliance and patient data sovereignty with robust, future-proof encryption for remote consultations and data exchange.
+- **Telemedicine & Healthcare Data**: Ensuring HIPAA compliance and patient data sovereignty with robust, post-quantum-ready encryption for remote consultations and data exchange.
 - **Legal & Judiciary Systems**: Maintaining absolute attorney-client privilege and secure exchange of classified legal documents.
 - **Decentralized Autonomous Organizations (DAOs)**: Securing governance communications and treasury operations in blockchain ecosystems.
 
@@ -1482,7 +1482,7 @@ Use the `test_logging.py` script to see an example of the enhanced security stat
 <!-- QUANTUM SHIELD: NEXT-GEN SECURE COMMUNICATIONS -->
 <div align="center">
   <h1>🔮 QUANTUM SHIELD 🛡️</h1>
-  <h3>FUTURE-PROOF CRYPTOGRAPHIC DEFENSE SYSTEM</h3>
+  <h3>post-quantum-ready CRYPTOGRAPHIC DEFENSE SYSTEM</h3>
   
   <p>
   <img src="https://img.shields.io/badge/SECURITY-MILITARY_GRADE-brightgreen?style=for-the-badge" alt="Security: Military Grade">
@@ -1559,7 +1559,7 @@ For maximum security:
 
 ### ⚡ BREAKTHROUGH: ENHANCED CRYPTOGRAPHIC MATRIX
 
-This system integrates revolutionary enhanced post-quantum cryptographic implementations, providing an unprecedented security framework that exceeds military-grade specifications with:
+This system integrates revolutionary enhanced post-quantum cryptographic implementations, providing an unprecedented security framework that exceeds high-assurance specifications with:
 
 - **Advanced Side-Channel Resistance**: Neutralizes electromagnetic and timing analysis attacks
 - **Quantum-Resistant Algorithms**: Mathematically proven to resist quantum computing attacks
@@ -1585,7 +1585,7 @@ The latest security update implements a comprehensive quantum-resistant defense 
 
 - **Quantum Cryptography Core**: Integrated throughout the system:
   - **EnhancedML-KEM-1024**: Quantum-resistant key encapsulation with advanced side-channel protection
-  - **EnhancedFALCON-1024**: Military-grade digital signatures with improved forgery resistance
+  - **EnhancedFALCON-1024**: high-assurance digital signatures with improved forgery resistance
   - **EnhancedHQC-256**: Secondary quantum defense layer for algorithmic diversity
   - **SPHINCS+**: Hash-based signatures providing mathematical quantum resistance
 
@@ -1610,7 +1610,7 @@ The latest security update implements a comprehensive quantum-resistant defense 
 The system has evolved to incorporate enhanced post-quantum cryptographic implementations across all security domains:
 
 - **Enhanced ML-KEM-1024**: Advanced key encapsulation with superior side-channel resistance
-- **Enhanced FALCON-1024**: Next-generation signature algorithm with military-grade security
+- **Enhanced FALCON-1024**: Next-generation signature algorithm with high-assurance security
 - **Enhanced HQC-256**: Supplementary algorithm providing cryptographic diversity
 - **Constant-Time Operations**: Temporal shield against timing-based attacks
 - **Neural Side-Channel Protection**: Advanced defense against all forms of side-channel attacks
@@ -1786,7 +1786,7 @@ QUANTUM NEXUS is a next-generation secure communications grid designed for high-
 
 ### 🌐 DIMENSIONAL TRANSPORT UPGRADE
 
-The latest neural architecture upgrade integrates enhanced post-quantum cryptographic implementations from the dimensional transport module (`pqc_algorithms.py`), providing state-of-the-art, military-grade, future-proof security with improved side-channel resistance, constant-time operations, and protection against emerging threats.
+The latest neural architecture upgrade integrates enhanced post-quantum cryptographic implementations from the dimensional transport module (`pqc_algorithms.py`), providing hybrid classical and post-quantum cryptographic primitives with improved side-channel resistance, constant-time operations, and protection against emerging threats.
 
 ### DEFENSE MATRIX CORE COMPONENTS
 
@@ -1832,14 +1832,14 @@ The latest neural upgrade introduces direct integration of quantum-resistant cry
 The neural architecture now fully integrates enhanced post-quantum cryptographic implementations from the dimensional transport module:
 
 - **Enhanced ML-KEM-1024**: Improved key encapsulation with better side-channel resistance and security
-- **Enhanced FALCON-1024**: Upgraded signature algorithm with military-grade security enhancements
+- **Enhanced FALCON-1024**: Upgraded signature algorithm with updated parameter configurations
 - **Enhanced HQC**: Additional algorithm for cryptographic diversity
 - **Temporal Operations**: Improved protection against timing side-channel attacks
 - **Neural Shield**: Enhanced security against all forms of side-channel attacks
 - **Secure Memory Grid**: Improved secure memory wiping and protection
 - **Security Testing Matrix**: Enhanced security testing and validation capabilities
 
-These implementations have been integrated throughout the entire neural architecture, replacing standard implementations with enhanced versions for truly state-of-the-art, military-grade, future-proof security.
+These implementations have been integrated throughout the entire neural architecture, replacing standard implementations with enhanced versions for truly hybrid classical and post-quantum cryptographic primitives.
 
 #### EnhancedFALCON_1024 Neural Implementation (June 2025)
 
@@ -1991,7 +1991,7 @@ To defeat memory-scraping attacks and ensure that sensitive cryptographic materi
 | **Memory Position Randomization** | Implements an ASLR-like mechanism (`MemoryPositionRandomizer`) that allocates memory for critical keys at randomized, page-aligned addresses.                                    | Thwarts memory-scanning attacks by making it computationally infeasible for an attacker to predict key locations.    |
 | **Process Isolation**        | Runs the most sensitive cryptographic operations (key generation, signing) in a sandboxed child process (`SecureProcessIsolation`) with a restricted interface to the main application. | Creates a strong security boundary; even if the main application is compromised, the crypto process remains isolated. |
 
-### QUANTUM RESISTANCE FUTURE-PROOFING
+### QUANTUM RESISTANCE post-quantum-readyING
 
 To ensure long-term security against the threat of future quantum computers, the application employs a multi-faceted, forward-thinking strategy for quantum resistance.
 
@@ -2122,7 +2122,7 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 </td>
 <td>
 
-⚠️ **WARNING**: This software implements military-grade security and contains anti-intrusion features that may terminate the process if tampering is detected.
+⚠️ **WARNING**: This software implements high-assurance security and contains anti-intrusion features that may terminate the process if tampering is detected.
 
 **NOT FOR EXPORT** in some jurisdictions due to strong cryptography.
 
@@ -2169,7 +2169,7 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 <div align="center">
   <br>
   <p>
-    <code>QUANTUM NEXUS • SECURE P2P COMMUNICATIONS • MILITARY-GRADE ENCRYPTION • NEURAL MESH ARCHITECTURE</code>
+    <code>QUANTUM NEXUS • SECURE P2P COMMUNICATIONS • high-assurance ENCRYPTION • NEURAL MESH ARCHITECTURE</code>
   </p>
   <br>
   <p>
